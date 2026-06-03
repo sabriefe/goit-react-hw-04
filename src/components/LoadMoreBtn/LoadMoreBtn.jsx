@@ -6,7 +6,7 @@ const LoadMoreBtn = ({ value, onClick }) => {
   };
   return (
     <>
-      <button type="submit" onClick={handler} className={css.btn}>
+      <button type="button" onClick={handler} className={css.btn}>
         Load more
       </button>
     </>

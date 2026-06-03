@@ -11,7 +11,7 @@ const ImageModal = ({ isOpen, image, onClose }) => {
     >
       {image && (
         <img
-          src={image.urls.small}
+          src={image.urls.regular}
           alt={image.alt_description}
           className={css.img}
         />

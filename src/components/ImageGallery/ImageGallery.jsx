@@ -7,7 +7,7 @@ const ImageGallery = ({ data, onImageClick }) => {
         {data.map((res) => (
           <li key={res.id} className={css.item}>
             <ImageCard
-              src={res.urls.small}
+              src={res.urls.regular}
               alt={res.alt_description}
               onClick={() => onImageClick(res)}
             />

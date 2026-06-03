@@ -18,7 +18,6 @@ function App() {
   };
   useEffect(() => {
     if (!search) return;
-
     const fetchData = async () => {
       try {
         setShowload(true);
@@ -37,7 +36,9 @@ function App() {
 
     fetchData();
   }, [page, search]);
-
+  const resetImages = (resVal) => {
+    setImages(resVal);
+  };
   const UpdatePage = (newpage) => {
     setPage(newpage);
   };
@@ -54,7 +55,7 @@ function App() {
   return (
     <>
       <Toaster position="top-right" />
-      <SearchBar onChange={updateSearch} />
+      <SearchBar onChange={updateSearch} onClick={resetImages} />
       {images.length !== 0 && (
         <ImageGallery data={images} onImageClick={openModal} />
       )}

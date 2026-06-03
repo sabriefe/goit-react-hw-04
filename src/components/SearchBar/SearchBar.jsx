@@ -1,11 +1,11 @@
 import css from "./SearchBar.module.css";
 import { IoIosSearch } from "react-icons/io";
 import toast from "react-hot-toast";
-const SearchBar = ({ onChange }) => {
+const SearchBar = ({ onChange, onClick }) => {
   const handler = (evt) => {
     evt.preventDefault();
+    onClick([]);
     const form = evt.target.elements.srcinp.value.trim();
-
     if (!form) {
       toast.error("Please enter a search term!");
       return;
